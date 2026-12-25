@@ -1,0 +1,17 @@
+Alex Sample
+alex.sample@example.com | +1 555 000 0000
+
+PROFESSIONAL SUMMARY
+Java developer with 5 years of experience building web applications.
+
+WORK EXPERIENCE
+Java Developer - Sample Corp (2019 - 2024)
+• was responsible for develop REST APIs with Spring Boot and Java, used by 3 internal teams
+• worked on migrating old monolith to microservices with Docker and Kubernetes
+• writed unit tests with JUnit and fixed bugs
+
+EDUCATION
+BSc Computer Science, Sample University (2015 - 2019)
+
+TECHNICAL SKILLS
+Java, Spring Boot, Hibernate, MySQL, Docker, Kubernetes, Git, JUnit

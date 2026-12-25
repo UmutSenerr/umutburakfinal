@@ -1,0 +1,188 @@
+{
+  "Python": {
+    "esco_title": "Python (computer programming)",
+    "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+    "aliases": [
+      "python3000",
+      "python prog",
+      "python2",
+      "python 3k",
+      "py3k",
+      "python3"
+    ]
+  },
+  "JavaScript": {
+    "esco_title": "JavaScript",
+    "esco_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+    "aliases": [
+      "javascript 1.7",
+      "javascript 1.6",
+      "escript",
+      "csjs",
+      "live script",
+      "server-side javascript"
+    ]
+  },
+  "TypeScript": {
+    "esco_title": "TypeScript",
+    "esco_uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+    "aliases": []
+  },
+  "Java": {
+    "esco_title": "Java (computer programming)",
+    "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+    "aliases": [
+      "javax",
+      "java posse"
+    ]
+  },
+  "C++": {
+    "esco_title": "C++",
+    "esco_uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+    "aliases": []
+  },
+  "C#": {
+    "esco_title": "C#",
+    "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+    "aliases": [
+      "c sharp"
+    ]
+  },
+  "Go": {
+    "esco_title": "accompany people",
+    "esco_uri": "http://data.europa.eu/esco/skill/ab89ad86-1098-44bb-9465-05af5624557c",
+    "aliases": [
+      "escort people",
+      "accompanying people",
+      "travel with people",
+      "go with people"
+    ]
+  },
+  "Rust": {
+    "esco_title": "remove rust from motor vehicles",
+    "esco_uri": "http://data.europa.eu/esco/skill/9227266e-36c5-4e34-99da-caba3bd44d02",
+    "aliases": [
+      "eliminate rust",
+      "eliminate corrosion",
+      "remove corrosion",
+      "remove rust"
+    ]
+  },
+  "PHP": {
+    "esco_title": "PHP",
+    "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+    "aliases": [
+      "php-fpm",
+      "phtml",
+      "elephpant",
+      "php 5.0",
+      "php5-fpm",
+      "php 4"
+    ]
+  },
+  "Ruby": {
+    "esco_title": "Ruby (computer programming)",
+    "esco_uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+    "aliases": [
+      "ruby lang",
+      "ruby-gnome2",
+      "ruby prog"
+    ]
+  },
+  "SQL": {
+    "esco_title": "SQL",
+    "esco_uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+    "aliases": [
+      "informix 4gl/sql",
+      "sequel",
+      "subquery"
+    ]
+  },
+  "React": {
+    "esco_title": "react to emergency situations in a live performance environment",
+    "esco_uri": "http://data.europa.eu/esco/skill/ca49f512-4434-49c1-8f49-9a078b60d2fe",
+    "aliases": []
+  },
+  "Spring": {
+    "esco_title": "types of spring",
+    "esco_uri": "http://data.europa.eu/esco/skill/c4dcfe3a-a8b0-4352-ba82-a5e345d88c08",
+    "aliases": [
+      "categories of coil",
+      "varieties of coil",
+      "varieties of spring",
+      "categories of spring",
+      "coil format",
+      "spring format"
+    ]
+  },
+  "Azure": {
+    "esco_title": "SQL Server",
+    "esco_uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+    "aliases": [
+      "microsoft sql server",
+      "sql server 2005",
+      "sql server 2014",
+      "sql server 2012",
+      "sql server web edition",
+      "azure sql database"
+    ]
+  },
+  "Linux": {
+    "esco_title": "Kali Linux",
+    "esco_uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+    "aliases": []
+  },
+  "REST": {
+    "esco_title": "promote balance between rest and activity",
+    "esco_uri": "http://data.europa.eu/esco/skill/9efc639c-712f-4857-acf9-ad311b7d69f3",
+    "aliases": []
+  },
+  "PostgreSQL": {
+    "esco_title": "PostgreSQL",
+    "esco_uri": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996",
+    "aliases": [
+      "postgres"
+    ]
+  },
+  "MySQL": {
+    "esco_title": "MySQL",
+    "esco_uri": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+    "aliases": [
+      "mysql enterprise edition",
+      "mysql cluster cge",
+      "mysql standard edition",
+      "mysql classic edition"
+    ]
+  },
+  "Redis": {
+    "esco_title": "redistribute wagered money",
+    "esco_uri": "http://data.europa.eu/esco/skill/3427db4f-e236-4308-a06c-65e6769609e8",
+    "aliases": []
+  },
+  "Testing": {
+    "esco_title": "levels of software testing",
+    "esco_uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+    "aliases": []
+  },
+  "HTML": {
+    "esco_title": "use markup languages",
+    "esco_uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+    "aliases": [
+      "use html",
+      "use xhtml",
+      "use mark-up languages"
+    ]
+  },
+  "CSS": {
+    "esco_title": "CSS",
+    "esco_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+    "aliases": [
+      "cascading style sheets"
+    ]
+  },
+  "Swift": {
+    "esco_title": "Swift (computer programming)",
+    "esco_uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+    "aliases": []
+  }
+}

@@ -1,0 +1,23 @@
+Deniz Örnek
+deniz.ornek@example.com | 0555 000 00 00
+linkedin.com/in/ornek-deniz
+
+ÖZET
+bilgisayar mühendisliği mezunuyum python ve sql biliyorum veri bilimi alanında çalışmak istiyorum takım çalışmasına yatkınım
+
+DENEYİM
+Veri Analisti - Örnek Teknoloji (2022 - 2024)
+• müşteri kayıp tahmini için python ve scikit-learn ile model yaptım, sonuçları her hafta yönetime raporladım
+• sql sorguları yazıldı ve 12 farklı rapor power bi ile hazırlandı
+• veri temizleme işleri yapıldı
+Stajyer - Deneme Yazılım (2021 - 2021)
+• flask ile küçük bir api yazdım ve docker ile çalıştırdım
+
+PROJELER
+• türkçe metin sınıflandırma projesi yaptım, pytorch ve bert kullanıldı doğruluk %87 çıktı
+
+EĞİTİM
+Bilgisayar Mühendisliği, Örnek Üniversitesi (2017 - 2021)
+
+BECERİLER
+Python, SQL, Pandas, Scikit-learn, PyTorch, Flask, Docker, Git, Power BI
